@@ -1,0 +1,1306 @@
+[
+    {
+        "problem": "Yet Another Array Problem",
+        "contestId": 2167,
+        "index": "D",
+        "submissionId": 346300558,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "2167_D_Yet Another Array Problem.cpp"
+    },
+    {
+        "problem": "Isamatdin and His Magic Wand!",
+        "contestId": 2167,
+        "index": "C",
+        "submissionId": 346257816,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "2167_C_Isamatdin and His Magic Wand!.cpp"
+    },
+    {
+        "problem": "Your Name",
+        "contestId": 2167,
+        "index": "B",
+        "submissionId": 346227474,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "2167_B_Your Name.cpp"
+    },
+    {
+        "problem": "Square?",
+        "contestId": 2167,
+        "index": "A",
+        "submissionId": 346205472,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "2167_A_Square_.cpp"
+    },
+    {
+        "problem": "Dragons",
+        "contestId": 230,
+        "index": "A",
+        "submissionId": 345990195,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "230_A_Dragons.cpp"
+    },
+    {
+        "problem": "I_love_\\%username\\%",
+        "contestId": 155,
+        "index": "A",
+        "submissionId": 345983891,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "155_A_I_love__%username_%.cpp"
+    },
+    {
+        "problem": "To My Critics",
+        "contestId": 1850,
+        "index": "A",
+        "submissionId": 345975675,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "1850_A_To My Critics.cpp"
+    },
+    {
+        "problem": "Beru-taxi",
+        "contestId": 706,
+        "index": "A",
+        "submissionId": 345974699,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "706_A_Beru-taxi.cpp"
+    },
+    {
+        "problem": "Interesting drink",
+        "contestId": 706,
+        "index": "B",
+        "submissionId": 345972112,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "706_B_Interesting drink.cpp"
+    },
+    {
+        "problem": "Beautiful Average",
+        "contestId": 2162,
+        "index": "A",
+        "submissionId": 344414590,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "2162_A_Beautiful Average.cpp"
+    },
+    {
+        "problem": "Lucky?",
+        "contestId": 1676,
+        "index": "A",
+        "submissionId": 344413886,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "1676_A_Lucky_.cpp"
+    },
+    {
+        "problem": "Gravity Flip",
+        "contestId": 405,
+        "index": "A",
+        "submissionId": 344413102,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "405_A_Gravity Flip.cpp"
+    },
+    {
+        "problem": "Helpful Maths",
+        "contestId": 339,
+        "index": "A",
+        "submissionId": 344412802,
+        "language": "C++23 (GCC 14-64, msys2)",
+        "file": "339_A_Helpful Maths.cpp"
+    },
+    {
+        "problem": "Be Positive",
+        "contestId": 2149,
+        "index": "A",
+        "submissionId": 344005694,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2149_A_Be Positive.cpp"
+    },
+    {
+        "problem": "Bit++",
+        "contestId": 282,
+        "index": "A",
+        "submissionId": 344002260,
+        "language": "C++17 (GCC 7-32)",
+        "file": "282_A_Bit++.cpp"
+    },
+    {
+        "problem": "Next Round",
+        "contestId": 158,
+        "index": "A",
+        "submissionId": 344000235,
+        "language": "C++17 (GCC 7-32)",
+        "file": "158_A_Next Round.cpp"
+    },
+    {
+        "problem": "Team",
+        "contestId": 231,
+        "index": "A",
+        "submissionId": 343991405,
+        "language": "C++17 (GCC 7-32)",
+        "file": "231_A_Team.cpp"
+    },
+    {
+        "problem": "Way Too Long Words",
+        "contestId": 71,
+        "index": "A",
+        "submissionId": 343989172,
+        "language": "C++17 (GCC 7-32)",
+        "file": "71_A_Way Too Long Words.cpp"
+    },
+    {
+        "problem": "Watermelon",
+        "contestId": 4,
+        "index": "A",
+        "submissionId": 343987077,
+        "language": "C++17 (GCC 7-32)",
+        "file": "4_A_Watermelon.cpp"
+    },
+    {
+        "problem": "False Alarm",
+        "contestId": 2117,
+        "index": "A",
+        "submissionId": 323467542,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2117_A_False Alarm.cpp"
+    },
+    {
+        "problem": "Cloudberry Jam",
+        "contestId": 2086,
+        "index": "A",
+        "submissionId": 322422489,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2086_A_Cloudberry Jam.cpp"
+    },
+    {
+        "problem": "Mahmoud and a Triangle",
+        "contestId": 766,
+        "index": "B",
+        "submissionId": 322076111,
+        "language": "C++17 (GCC 7-32)",
+        "file": "766_B_Mahmoud and a Triangle.cpp"
+    },
+    {
+        "problem": "Square Year",
+        "contestId": 2114,
+        "index": "A",
+        "submissionId": 322068749,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2114_A_Square Year.cpp"
+    },
+    {
+        "problem": "Ideal Generator",
+        "contestId": 2093,
+        "index": "A",
+        "submissionId": 320259149,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2093_A_Ideal Generator.cpp"
+    },
+    {
+        "problem": "It's Time To Duel",
+        "contestId": 2109,
+        "index": "A",
+        "submissionId": 320086558,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2109_A_It's Time To Duel.cpp"
+    },
+    {
+        "problem": "Maximum Increase",
+        "contestId": 702,
+        "index": "A",
+        "submissionId": 319915328,
+        "language": "C++17 (GCC 7-32)",
+        "file": "702_A_Maximum Increase.cpp"
+    },
+    {
+        "problem": "Simple Repetition",
+        "contestId": 2093,
+        "index": "C",
+        "submissionId": 319906545,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2093_C_Simple Repetition.cpp"
+    },
+    {
+        "problem": "The Picky Cat",
+        "contestId": 2102,
+        "index": "B",
+        "submissionId": 319902937,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2102_B_The Picky Cat.cpp"
+    },
+    {
+        "problem": "Three Decks",
+        "contestId": 2104,
+        "index": "A",
+        "submissionId": 319797489,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2104_A_Three Decks.cpp"
+    },
+    {
+        "problem": "Dr. TC",
+        "contestId": 2106,
+        "index": "A",
+        "submissionId": 319679828,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2106_A_Dr. TC.cpp"
+    },
+    {
+        "problem": "Kefa and First Steps",
+        "contestId": 580,
+        "index": "A",
+        "submissionId": 319665649,
+        "language": "C++17 (GCC 7-32)",
+        "file": "580_A_Kefa and First Steps.cpp"
+    },
+    {
+        "problem": "The New Year: Meeting Friends",
+        "contestId": 723,
+        "index": "A",
+        "submissionId": 319663553,
+        "language": "C++17 (GCC 7-32)",
+        "file": "723_A_The New Year_ Meeting Friends.cpp"
+    },
+    {
+        "problem": "Pythagorean Theorem II",
+        "contestId": 304,
+        "index": "A",
+        "submissionId": 319661955,
+        "language": "C++17 (GCC 7-32)",
+        "file": "304_A_Pythagorean Theorem II.cpp"
+    },
+    {
+        "problem": "Sum of Round Numbers",
+        "contestId": 1352,
+        "index": "A",
+        "submissionId": 319428283,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1352_A_Sum of Round Numbers.cpp"
+    },
+    {
+        "problem": "Same Parity Summands",
+        "contestId": 1352,
+        "index": "B",
+        "submissionId": 319425980,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1352_B_Same Parity Summands.cpp"
+    },
+    {
+        "problem": "Trippi Troppi",
+        "contestId": 2094,
+        "index": "A",
+        "submissionId": 319403753,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2094_A_Trippi Troppi.cpp"
+    },
+    {
+        "problem": "Brr Brrr Patapim",
+        "contestId": 2094,
+        "index": "C",
+        "submissionId": 319210112,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2094_C_Brr Brrr Patapim.cpp"
+    },
+    {
+        "problem": "Again Twenty Five!",
+        "contestId": 630,
+        "index": "A",
+        "submissionId": 304570470,
+        "language": "C++17 (GCC 7-32)",
+        "file": "630_A_Again Twenty Five!.cpp"
+    },
+    {
+        "problem": "Plus or Minus",
+        "contestId": 1807,
+        "index": "A",
+        "submissionId": 303997511,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1807_A_Plus or Minus.cpp"
+    },
+    {
+        "problem": "Robin Helps",
+        "contestId": 2014,
+        "index": "A",
+        "submissionId": 285271231,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2014_A_Robin Helps.cpp"
+    },
+    {
+        "problem": "Find Minimum Operations",
+        "contestId": 2020,
+        "index": "A",
+        "submissionId": 285173966,
+        "language": "C++17 (GCC 7-32)",
+        "file": "2020_A_Find Minimum Operations.cpp"
+    },
+    {
+        "problem": "Cover in Water",
+        "contestId": 1900,
+        "index": "A",
+        "submissionId": 267803183,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1900_A_Cover in Water.cpp"
+    },
+    {
+        "problem": "Candies and Two Sisters",
+        "contestId": 1335,
+        "index": "A",
+        "submissionId": 266324887,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1335_A_Candies and Two Sisters.cpp"
+    },
+    {
+        "problem": "Yet Another Two Integers Problem",
+        "contestId": 1409,
+        "index": "A",
+        "submissionId": 266322651,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1409_A_Yet Another Two Integers Problem.cpp"
+    },
+    {
+        "problem": "Vlad and the Best of Five",
+        "contestId": 1926,
+        "index": "A",
+        "submissionId": 247235182,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1926_A_Vlad and the Best of Five.cpp"
+    },
+    {
+        "problem": "Odd One Out",
+        "contestId": 1915,
+        "index": "A",
+        "submissionId": 239230905,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1915_A_Odd One Out.cpp"
+    },
+    {
+        "problem": "Treasure Chest",
+        "contestId": 1895,
+        "index": "A",
+        "submissionId": 231191124,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1895_A_Treasure Chest.cpp"
+    },
+    {
+        "problem": "Building an Aquarium",
+        "contestId": 1873,
+        "index": "E",
+        "submissionId": 231156554,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1873_E_Building an Aquarium.cpp"
+    },
+    {
+        "problem": "Short Sort",
+        "contestId": 1873,
+        "index": "A",
+        "submissionId": 230770336,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1873_A_Short Sort.cpp"
+    },
+    {
+        "problem": "Good Kid",
+        "contestId": 1873,
+        "index": "B",
+        "submissionId": 230769620,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1873_B_Good Kid.cpp"
+    },
+    {
+        "problem": "Target Practice",
+        "contestId": 1873,
+        "index": "C",
+        "submissionId": 230766618,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1873_C_Target Practice.cpp"
+    },
+    {
+        "problem": "1D Eraser",
+        "contestId": 1873,
+        "index": "D",
+        "submissionId": 230764539,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1873_D_1D Eraser.cpp"
+    },
+    {
+        "problem": "Buttons",
+        "contestId": 1858,
+        "index": "A",
+        "submissionId": 219990513,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1858_A_Buttons.cpp"
+    },
+    {
+        "problem": "United We Stand",
+        "contestId": 1859,
+        "index": "A",
+        "submissionId": 218591746,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1859_A_United We Stand.cpp"
+    },
+    {
+        "problem": "Maximum Rounding",
+        "contestId": 1857,
+        "index": "B",
+        "submissionId": 218038339,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1857_B_Maximum Rounding.cpp"
+    },
+    {
+        "problem": "Array Coloring",
+        "contestId": 1857,
+        "index": "A",
+        "submissionId": 217990281,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1857_A_Array Coloring.cpp"
+    },
+    {
+        "problem": "Sasha and Array Coloring",
+        "contestId": 1843,
+        "index": "A",
+        "submissionId": 217585004,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1843_A_Sasha and Array Coloring.cpp"
+    },
+    {
+        "problem": "YES or YES?",
+        "contestId": 1703,
+        "index": "A",
+        "submissionId": 216000671,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1703_A_YES or YES_.cpp"
+    },
+    {
+        "problem": "Morning Sandwich",
+        "contestId": 1849,
+        "index": "A",
+        "submissionId": 215982642,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1849_A_Morning Sandwich.cpp"
+    },
+    {
+        "problem": "IQ test",
+        "contestId": 25,
+        "index": "A",
+        "submissionId": 208321108,
+        "language": "C++14 (GCC 6-32)",
+        "file": "25_A_IQ test.cpp"
+    },
+    {
+        "problem": "Remove Smallest",
+        "contestId": 1399,
+        "index": "A",
+        "submissionId": 208176584,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1399_A_Remove Smallest.cpp"
+    },
+    {
+        "problem": "Grade Allocation",
+        "contestId": 1316,
+        "index": "A",
+        "submissionId": 204487045,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1316_A_Grade Allocation.cpp"
+    },
+    {
+        "problem": "Puzzle Pieces",
+        "contestId": 1345,
+        "index": "A",
+        "submissionId": 204484689,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1345_A_Puzzle Pieces.cpp"
+    },
+    {
+        "problem": "Boy or Girl",
+        "contestId": 236,
+        "index": "A",
+        "submissionId": 204481837,
+        "language": "C++14 (GCC 6-32)",
+        "file": "236_A_Boy or Girl.cpp"
+    },
+    {
+        "problem": "Word",
+        "contestId": 59,
+        "index": "A",
+        "submissionId": 204470598,
+        "language": "C++14 (GCC 6-32)",
+        "file": "59_A_Word.cpp"
+    },
+    {
+        "problem": "PizzaForces",
+        "contestId": 1555,
+        "index": "A",
+        "submissionId": 204201853,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1555_A_PizzaForces.cpp"
+    },
+    {
+        "problem": "Dislike of Threes",
+        "contestId": 1560,
+        "index": "A",
+        "submissionId": 204184690,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1560_A_Dislike of Threes.cpp"
+    },
+    {
+        "problem": "Hit the Lottery",
+        "contestId": 996,
+        "index": "A",
+        "submissionId": 204129280,
+        "language": "C++14 (GCC 6-32)",
+        "file": "996_A_Hit the Lottery.cpp"
+    },
+    {
+        "problem": "01 Game",
+        "contestId": 1373,
+        "index": "B",
+        "submissionId": 204085051,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1373_B_01 Game.cpp"
+    },
+    {
+        "problem": "Business trip",
+        "contestId": 149,
+        "index": "A",
+        "submissionId": 204082601,
+        "language": "C++14 (GCC 6-32)",
+        "file": "149_A_Business trip.cpp"
+    },
+    {
+        "problem": "Lunch Rush",
+        "contestId": 276,
+        "index": "A",
+        "submissionId": 204080389,
+        "language": "C++14 (GCC 6-32)",
+        "file": "276_A_Lunch Rush.cpp"
+    },
+    {
+        "problem": "Karina and Array",
+        "contestId": 1822,
+        "index": "B",
+        "submissionId": 203824429,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1822_B_Karina and Array.cpp"
+    },
+    {
+        "problem": "Two-gram",
+        "contestId": 977,
+        "index": "B",
+        "submissionId": 203445160,
+        "language": "C++14 (GCC 6-32)",
+        "file": "977_B_Two-gram.cpp"
+    },
+    {
+        "problem": "TubeTube Feed",
+        "contestId": 1822,
+        "index": "A",
+        "submissionId": 203356333,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1822_A_TubeTube Feed.cpp"
+    },
+    {
+        "problem": "Magic Numbers",
+        "contestId": 320,
+        "index": "A",
+        "submissionId": 203351024,
+        "language": "C++14 (GCC 6-32)",
+        "file": "320_A_Magic Numbers.cpp"
+    },
+    {
+        "problem": "Case of the Zeros and Ones",
+        "contestId": 556,
+        "index": "A",
+        "submissionId": 203162957,
+        "language": "C++14 (GCC 6-32)",
+        "file": "556_A_Case of the Zeros and Ones.cpp"
+    },
+    {
+        "problem": "Keyboard",
+        "contestId": 474,
+        "index": "A",
+        "submissionId": 203067546,
+        "language": "C++14 (GCC 6-32)",
+        "file": "474_A_Keyboard.cpp"
+    },
+    {
+        "problem": "Matching",
+        "contestId": 1821,
+        "index": "A",
+        "submissionId": 202972476,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1821_A_Matching.cpp"
+    },
+    {
+        "problem": "Sale",
+        "contestId": 34,
+        "index": "B",
+        "submissionId": 202874653,
+        "language": "C++14 (GCC 6-32)",
+        "file": "34_B_Sale.cpp"
+    },
+    {
+        "problem": "New Year Candles",
+        "contestId": 379,
+        "index": "A",
+        "submissionId": 202713201,
+        "language": "C++14 (GCC 6-32)",
+        "file": "379_A_New Year Candles.cpp"
+    },
+    {
+        "problem": "Football",
+        "contestId": 43,
+        "index": "A",
+        "submissionId": 202624200,
+        "language": "C++14 (GCC 6-32)",
+        "file": "43_A_Football.cpp"
+    },
+    {
+        "problem": "Reconnaissance 2",
+        "contestId": 34,
+        "index": "A",
+        "submissionId": 202616375,
+        "language": "C++14 (GCC 6-32)",
+        "file": "34_A_Reconnaissance 2.cpp"
+    },
+    {
+        "problem": "Even Odds",
+        "contestId": 318,
+        "index": "A",
+        "submissionId": 202588485,
+        "language": "C++14 (GCC 6-32)",
+        "file": "318_A_Even Odds.cpp"
+    },
+    {
+        "problem": "Odd Divisor",
+        "contestId": 1475,
+        "index": "A",
+        "submissionId": 202515461,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1475_A_Odd Divisor.cpp"
+    },
+    {
+        "problem": "Game With Sticks",
+        "contestId": 451,
+        "index": "A",
+        "submissionId": 202322477,
+        "language": "C++14 (GCC 6-32)",
+        "file": "451_A_Game With Sticks.cpp"
+    },
+    {
+        "problem": "Divisibility by Eight",
+        "contestId": 550,
+        "index": "C",
+        "submissionId": 202105427,
+        "language": "C++14 (GCC 6-32)",
+        "file": "550_C_Divisibility by Eight.cpp"
+    },
+    {
+        "problem": "Puzzles",
+        "contestId": 337,
+        "index": "A",
+        "submissionId": 201722099,
+        "language": "C++14 (GCC 6-32)",
+        "file": "337_A_Puzzles.cpp"
+    },
+    {
+        "problem": "I Wanna Be the Guy",
+        "contestId": 469,
+        "index": "A",
+        "submissionId": 201429438,
+        "language": "C++14 (GCC 6-32)",
+        "file": "469_A_I Wanna Be the Guy.cpp"
+    },
+    {
+        "problem": "cAPS lOCK",
+        "contestId": 131,
+        "index": "A",
+        "submissionId": 200893159,
+        "language": "C++14 (GCC 6-32)",
+        "file": "131_A_cAPS lOCK.cpp"
+    },
+    {
+        "problem": "Insert Digit",
+        "contestId": 1811,
+        "index": "A",
+        "submissionId": 200751170,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1811_A_Insert Digit.cpp"
+    },
+    {
+        "problem": "Petr and a Combination Lock",
+        "contestId": 1097,
+        "index": "B",
+        "submissionId": 199185738,
+        "language": "C++17 (GCC 7-32)",
+        "file": "1097_B_Petr and a Combination Lock.cpp"
+    },
+    {
+        "problem": "Dubstep",
+        "contestId": 208,
+        "index": "A",
+        "submissionId": 195101081,
+        "language": "C++17 (GCC 7-32)",
+        "file": "208_A_Dubstep.cpp"
+    },
+    {
+        "problem": "Letter",
+        "contestId": 14,
+        "index": "A",
+        "submissionId": 194721163,
+        "language": "C++14 (GCC 6-32)",
+        "file": "14_A_Letter.cpp"
+    },
+    {
+        "problem": "Yes-Yes?",
+        "contestId": 1759,
+        "index": "A",
+        "submissionId": 194636542,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1759_A_Yes-Yes_.cpp"
+    },
+    {
+        "problem": "Division?",
+        "contestId": 1669,
+        "index": "A",
+        "submissionId": 192462341,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1669_A_Division_.cpp"
+    },
+    {
+        "problem": "Spy Detected!",
+        "contestId": 1512,
+        "index": "A",
+        "submissionId": 192208858,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1512_A_Spy Detected!.cpp"
+    },
+    {
+        "problem": "Choosing Teams",
+        "contestId": 432,
+        "index": "A",
+        "submissionId": 192202565,
+        "language": "C++14 (GCC 6-32)",
+        "file": "432_A_Choosing Teams.cpp"
+    },
+    {
+        "problem": "Prepend and Append",
+        "contestId": 1791,
+        "index": "C",
+        "submissionId": 192200951,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1791_C_Prepend and Append.cpp"
+    },
+    {
+        "problem": "Following Directions",
+        "contestId": 1791,
+        "index": "B",
+        "submissionId": 191945422,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1791_B_Following Directions.cpp"
+    },
+    {
+        "problem": "Codeforces Checking",
+        "contestId": 1791,
+        "index": "A",
+        "submissionId": 191934309,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1791_A_Codeforces Checking.cpp"
+    },
+    {
+        "problem": "Extremely Round",
+        "contestId": 1766,
+        "index": "A",
+        "submissionId": 191716445,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1766_A_Extremely Round.cpp"
+    },
+    {
+        "problem": "Police Recruits",
+        "contestId": 427,
+        "index": "A",
+        "submissionId": 191217353,
+        "language": "C++14 (GCC 6-32)",
+        "file": "427_A_Police Recruits.cpp"
+    },
+    {
+        "problem": "Fox And Snake",
+        "contestId": 510,
+        "index": "A",
+        "submissionId": 191213391,
+        "language": "C++14 (GCC 6-32)",
+        "file": "510_A_Fox And Snake.cpp"
+    },
+    {
+        "problem": "Games",
+        "contestId": 268,
+        "index": "A",
+        "submissionId": 190923432,
+        "language": "C++14 (GCC 6-32)",
+        "file": "268_A_Games.cpp"
+    },
+    {
+        "problem": "Polycarp and the Day of Pi",
+        "contestId": 1790,
+        "index": "A",
+        "submissionId": 190920850,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1790_A_Polycarp and the Day of Pi.cpp"
+    },
+    {
+        "problem": "C+=",
+        "contestId": 1368,
+        "index": "A",
+        "submissionId": 190762111,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1368_A_C+=.cpp"
+    },
+    {
+        "problem": "Second Order Statistics",
+        "contestId": 22,
+        "index": "A",
+        "submissionId": 190727452,
+        "language": "C++14 (GCC 6-32)",
+        "file": "22_A_Second Order Statistics.cpp"
+    },
+    {
+        "problem": "I'm bored with life",
+        "contestId": 822,
+        "index": "A",
+        "submissionId": 190317672,
+        "language": "C++14 (GCC 6-32)",
+        "file": "822_A_I'm bored with life.cpp"
+    },
+    {
+        "problem": "Amusing Joke",
+        "contestId": 141,
+        "index": "A",
+        "submissionId": 189788031,
+        "language": "C++14 (GCC 6-32)",
+        "file": "141_A_Amusing Joke.cpp"
+    },
+    {
+        "problem": "Anton and Letters",
+        "contestId": 443,
+        "index": "A",
+        "submissionId": 189787242,
+        "language": "C++14 (GCC 6-32)",
+        "file": "443_A_Anton and Letters.cpp"
+    },
+    {
+        "problem": "Soft Drinking",
+        "contestId": 151,
+        "index": "A",
+        "submissionId": 189479816,
+        "language": "C++14 (GCC 6-32)",
+        "file": "151_A_Soft Drinking.cpp"
+    },
+    {
+        "problem": "Vasya and Socks",
+        "contestId": 460,
+        "index": "A",
+        "submissionId": 189477561,
+        "language": "C++14 (GCC 6-32)",
+        "file": "460_A_Vasya and Socks.cpp"
+    },
+    {
+        "problem": "Squares and Cubes",
+        "contestId": 1619,
+        "index": "B",
+        "submissionId": 188339328,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1619_B_Squares and Cubes.cpp"
+    },
+    {
+        "problem": "Anton and Polyhedrons",
+        "contestId": 785,
+        "index": "A",
+        "submissionId": 188226029,
+        "language": "C++14 (GCC 6-32)",
+        "file": "785_A_Anton and Polyhedrons.cpp"
+    },
+    {
+        "problem": "Pangram",
+        "contestId": 520,
+        "index": "A",
+        "submissionId": 188223947,
+        "language": "C++14 (GCC 6-32)",
+        "file": "520_A_Pangram.cpp"
+    },
+    {
+        "problem": "A+B?",
+        "contestId": 1772,
+        "index": "A",
+        "submissionId": 188137956,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1772_A_A+B_.cpp"
+    },
+    {
+        "problem": "Atilla's Favorite Problem",
+        "contestId": 1760,
+        "index": "B",
+        "submissionId": 187967457,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1760_B_Atilla's Favorite Problem.cpp"
+    },
+    {
+        "problem": "Maximum GCD",
+        "contestId": 1370,
+        "index": "A",
+        "submissionId": 187965555,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1370_A_Maximum GCD.cpp"
+    },
+    {
+        "problem": "Holiday Of Equality",
+        "contestId": 758,
+        "index": "A",
+        "submissionId": 187964619,
+        "language": "C++14 (GCC 6-32)",
+        "file": "758_A_Holiday Of Equality.cpp"
+    },
+    {
+        "problem": "Buy a Shovel",
+        "contestId": 732,
+        "index": "A",
+        "submissionId": 187963897,
+        "language": "C++14 (GCC 6-32)",
+        "file": "732_A_Buy a Shovel.cpp"
+    },
+    {
+        "problem": "Magnets",
+        "contestId": 344,
+        "index": "A",
+        "submissionId": 187687391,
+        "language": "C++14 (GCC 6-32)",
+        "file": "344_A_Magnets.cpp"
+    },
+    {
+        "problem": "Twins",
+        "contestId": 160,
+        "index": "A",
+        "submissionId": 187686579,
+        "language": "C++14 (GCC 6-32)",
+        "file": "160_A_Twins.cpp"
+    },
+    {
+        "problem": "Football",
+        "contestId": 96,
+        "index": "A",
+        "submissionId": 187683391,
+        "language": "C++14 (GCC 6-32)",
+        "file": "96_A_Football.cpp"
+    },
+    {
+        "problem": "Medium Number",
+        "contestId": 1760,
+        "index": "A",
+        "submissionId": 187533083,
+        "language": "C++14 (GCC 6-32)",
+        "file": "1760_A_Medium Number.cpp"
+    },
+    {
+        "problem": "Expression",
+        "contestId": 479,
+        "index": "A",
+        "submissionId": 187495490,
+        "language": "C++14 (GCC 6-32)",
+        "file": "479_A_Expression.cpp"
+    },
+    {
+        "problem": "Vasya the Hipster",
+        "contestId": 581,
+        "index": "A",
+        "submissionId": 187477979,
+        "language": "C++14 (GCC 6-32)",
+        "file": "581_A_Vasya the Hipster.cpp"
+    },
+    {
+        "problem": "Ultra-Fast Mathematician",
+        "contestId": 61,
+        "index": "A",
+        "submissionId": 187081738,
+        "language": "C++14 (GCC 6-32)",
+        "file": "61_A_Ultra-Fast Mathematician.cpp"
+    },
+    {
+        "problem": "Insomnia cure",
+        "contestId": 148,
+        "index": "A",
+        "submissionId": 187080387,
+        "language": "C++14 (GCC 6-32)",
+        "file": "148_A_Insomnia cure.cpp"
+    },
+    {
+        "problem": "Presents",
+        "contestId": 136,
+        "index": "A",
+        "submissionId": 187079509,
+        "language": "C++14 (GCC 6-32)",
+        "file": "136_A_Presents.cpp"
+    },
+    {
+        "problem": "New Year and Hurry",
+        "contestId": 750,
+        "index": "A",
+        "submissionId": 186812828,
+        "language": "C++14 (GCC 6-32)",
+        "file": "750_A_New Year and Hurry.cpp"
+    },
+    {
+        "problem": "Drinks",
+        "contestId": 200,
+        "index": "B",
+        "submissionId": 186808680,
+        "language": "C++14 (GCC 6-32)",
+        "file": "200_B_Drinks.cpp"
+    },
+    {
+        "problem": "Restoring Three Numbers",
+        "contestId": 1154,
+        "index": "A",
+        "submissionId": 186628828,
+        "language": "GNU C11",
+        "file": "1154_A_Restoring Three Numbers.cpp"
+    },
+    {
+        "problem": "Divisibility Problem",
+        "contestId": 1328,
+        "index": "A",
+        "submissionId": 186627244,
+        "language": "GNU C11",
+        "file": "1328_A_Divisibility Problem.cpp"
+    },
+    {
+        "problem": "Wrong Subtraction",
+        "contestId": 977,
+        "index": "A",
+        "submissionId": 186624561,
+        "language": "C++14 (GCC 6-32)",
+        "file": "977_A_Wrong Subtraction.cpp"
+    },
+    {
+        "problem": "Year of University Entrance",
+        "contestId": 769,
+        "index": "A",
+        "submissionId": 183147790,
+        "language": "GNU C11",
+        "file": "769_A_Year of University Entrance.cpp"
+    },
+    {
+        "problem": "Tram",
+        "contestId": 116,
+        "index": "A",
+        "submissionId": 183144119,
+        "language": "GNU C11",
+        "file": "116_A_Tram.cpp"
+    },
+    {
+        "problem": "Stones on the Table",
+        "contestId": 266,
+        "index": "A",
+        "submissionId": 182967751,
+        "language": "GNU C11",
+        "file": "266_A_Stones on the Table.cpp"
+    },
+    {
+        "problem": "String Task",
+        "contestId": 118,
+        "index": "A",
+        "submissionId": 182474789,
+        "language": "GNU C11",
+        "file": "118_A_String Task.cpp"
+    },
+    {
+        "problem": "Anton and Danik",
+        "contestId": 734,
+        "index": "A",
+        "submissionId": 180000403,
+        "language": "GNU C11",
+        "file": "734_A_Anton and Danik.cpp"
+    },
+    {
+        "problem": "Is your horseshoe on the other hoof?",
+        "contestId": 228,
+        "index": "A",
+        "submissionId": 179887322,
+        "language": "GNU C11",
+        "file": "228_A_Is your horseshoe on the other hoof_.cpp"
+    },
+    {
+        "problem": "Word Capitalization",
+        "contestId": 281,
+        "index": "A",
+        "submissionId": 179873818,
+        "language": "GNU C11",
+        "file": "281_A_Word Capitalization.cpp"
+    },
+    {
+        "problem": "Calculating Function",
+        "contestId": 486,
+        "index": "A",
+        "submissionId": 179870261,
+        "language": "GNU C11",
+        "file": "486_A_Calculating Function.cpp"
+    },
+    {
+        "problem": "HQ9+",
+        "contestId": 133,
+        "index": "A",
+        "submissionId": 179315830,
+        "language": "GNU C11",
+        "file": "133_A_HQ9+.cpp"
+    },
+    {
+        "problem": "George and Accommodation",
+        "contestId": 467,
+        "index": "A",
+        "submissionId": 179309794,
+        "language": "GNU C11",
+        "file": "467_A_George and Accommodation.cpp"
+    },
+    {
+        "problem": "Nearly Lucky Number",
+        "contestId": 110,
+        "index": "A",
+        "submissionId": 179305119,
+        "language": "GNU C11",
+        "file": "110_A_Nearly Lucky Number.cpp"
+    },
+    {
+        "problem": "Lucky Division",
+        "contestId": 122,
+        "index": "A",
+        "submissionId": 179300910,
+        "language": "GNU C11",
+        "file": "122_A_Lucky Division.cpp"
+    },
+    {
+        "problem": "Vanya and Fence",
+        "contestId": 677,
+        "index": "A",
+        "submissionId": 179294139,
+        "language": "GNU C11",
+        "file": "677_A_Vanya and Fence.cpp"
+    },
+    {
+        "problem": "Chat room",
+        "contestId": 58,
+        "index": "A",
+        "submissionId": 179287590,
+        "language": "GNU C11",
+        "file": "58_A_Chat room.cpp"
+    },
+    {
+        "problem": "Translation",
+        "contestId": 41,
+        "index": "A",
+        "submissionId": 179189584,
+        "language": "GNU C11",
+        "file": "41_A_Translation.cpp"
+    },
+    {
+        "problem": "In Search of an Easy Problem",
+        "contestId": 1030,
+        "index": "A",
+        "submissionId": 179123712,
+        "language": "GNU C11",
+        "file": "1030_A_In Search of an Easy Problem.cpp"
+    },
+    {
+        "problem": "Beautiful Year",
+        "contestId": 271,
+        "index": "A",
+        "submissionId": 179122827,
+        "language": "GNU C11",
+        "file": "271_A_Beautiful Year.cpp"
+    },
+    {
+        "problem": "Elephant",
+        "contestId": 617,
+        "index": "A",
+        "submissionId": 178955208,
+        "language": "GNU C11",
+        "file": "617_A_Elephant.cpp"
+    },
+    {
+        "problem": "Young Physicist",
+        "contestId": 69,
+        "index": "A",
+        "submissionId": 178952642,
+        "language": "GNU C11",
+        "file": "69_A_Young Physicist.cpp"
+    },
+    {
+        "problem": "Soldier and Bananas",
+        "contestId": 546,
+        "index": "A",
+        "submissionId": 178949833,
+        "language": "GNU C11",
+        "file": "546_A_Soldier and Bananas.cpp"
+    },
+    {
+        "problem": "Bear and Big Brother",
+        "contestId": 791,
+        "index": "A",
+        "submissionId": 178937233,
+        "language": "GNU C11",
+        "file": "791_A_Bear and Big Brother.cpp"
+    },
+    {
+        "problem": "Petya and Strings",
+        "contestId": 112,
+        "index": "A",
+        "submissionId": 178847212,
+        "language": "GNU C11",
+        "file": "112_A_Petya and Strings.cpp"
+    },
+    {
+        "problem": "Increasing",
+        "contestId": 1742,
+        "index": "B",
+        "submissionId": 178772422,
+        "language": "GNU C11",
+        "file": "1742_B_Increasing.cpp"
+    },
+    {
+        "problem": "Sum",
+        "contestId": 1742,
+        "index": "A",
+        "submissionId": 178762011,
+        "language": "GNU C11",
+        "file": "1742_A_Sum.cpp"
+    },
+    {
+        "problem": "Beautiful Matrix",
+        "contestId": 263,
+        "index": "A",
+        "submissionId": 178454287,
+        "language": "GNU C11",
+        "file": "263_A_Beautiful Matrix.cpp"
+    },
+    {
+        "problem": "Hulk",
+        "contestId": 705,
+        "index": "A",
+        "submissionId": 177893591,
+        "language": "GNU C11",
+        "file": "705_A_Hulk.cpp"
+    },
+    {
+        "problem": "Theatre Square",
+        "contestId": 1,
+        "index": "A",
+        "submissionId": 175834952,
+        "language": "GNU C11",
+        "file": "1_A_Theatre Square.cpp"
+    },
+    {
+        "problem": "Domino piling",
+        "contestId": 50,
+        "index": "A",
+        "submissionId": 174016844,
+        "language": "GNU C11",
+        "file": "50_A_Domino piling.cpp"
+    },
+    {
+        "problem": "Mahmoud and Ehab and the even-odd game",
+        "contestId": 959,
+        "index": "A",
+        "submissionId": 173507802,
+        "language": "GNU C11",
+        "file": "959_A_Mahmoud and Ehab and the even-odd game.cpp"
+    }
+]

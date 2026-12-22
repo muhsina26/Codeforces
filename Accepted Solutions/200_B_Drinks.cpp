@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int n,i;
+    double sum=0;
+    cin>>n;
+    int a[n];
+    for(i=0;i<n;i++)
+    {
+        cin>>a[i];
+        sum=sum+a[i];
+    }
+    double m;
+    m=sum/n;
+    cout<<m;
+
+}

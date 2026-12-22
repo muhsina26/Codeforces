@@ -1,0 +1,30 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main()
+{
+    int n;
+    cin>>n;
+    int p,q,x,y;
+    cin>>p;
+    set<int>s;
+    for(int i=0;i<p;i++)
+    {
+        cin>>x;
+        s.insert(x);
+    }
+    cin>>q;
+    for(int i=0;i<q;i++)
+    {
+        cin>>y;
+        s.insert(y);
+    }
+    if(s.size()==n)
+    {
+        cout<<"I become the guy."<<endl;
+    }
+    else
+    {
+        cout<<"Oh, my keyboard!"<<endl;
+    }
+    
+}
